@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">TP_Room</string>
+    <string name="bienvenue">Bienvenue dans l\'app Room ! Les opérations de base de données se font en arrière-plan.</string>
+</resources>
