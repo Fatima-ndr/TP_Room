@@ -27,10 +27,10 @@ class MainActivity : AppCompatActivity() {
             utilisateurDao.supprimerTousUtilisateurs()
 
             val utilisateurs = listOf(
-                Utilisateur(nom = "Hadil Dila", email = "hadildila@esi.dz"),
-                Utilisateur(nom = "Maria Naimi", email = "marianaimi@esi.dz"),
-                Utilisateur(nom = "Ahmed Mati", email = "ahmedmati@esi.dz") ,
-                Utilisateur(nom = "Ayoub Morsli", email = "ayoubmorsli@esi.dz")
+                Utilisateur(nom = "lara Bensalem", email = "lara.bensalem@esi.dz"),
+                Utilisateur(nom = "Anis Benali", email = "Anis.benali@esi.dz"),
+                Utilisateur(nom = "Leila Hadj", email = "leila.hadj@esi.dz") ,
+                Utilisateur(nom = "Amine chaalal", email = "Amine.chaalal@esi.dz")
             )
 
             utilisateurs.forEach { insererUtilisateur(it) }
